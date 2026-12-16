@@ -1,0 +1,2 @@
+# Información pendiente para casos completos
+Para cada uno de los once proyectos solicitar: contexto y desafío reales; alcance y solución desarrollada por Founder Journey; servicios aplicados; material visual original autorizado; resultados verificables y su fuente; testimonio autorizado, si existe. No publicar campos incompletos ni crear resultados ficticios. Las fichas actuales contienen exclusivamente nombre, categoría, grupo, enlace y captura real del sitio público.
