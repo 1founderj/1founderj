@@ -269,7 +269,8 @@ p {
   background: var(--primary);
 }
 .hero-visual {
-  height: 565px;
+  aspect-ratio: 1060 / 928;
+  height: auto;
   position: relative;
   background: var(--secondary);
 }
@@ -277,7 +278,7 @@ p {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: 63% center;
+  object-position: center;
 }
 .image-coordinate {
   position: absolute;
@@ -822,9 +823,6 @@ p {
   .hero h1 {
     letter-spacing: -3px;
   }
-  .hero-visual {
-    height: 500px;
-  }
   .navigation {
     margin-left: 0;
     gap: 24px;
@@ -923,9 +921,6 @@ p {
   }
   .hero-note {
     display: none;
-  }
-  .hero-visual {
-    height: 390px;
   }
   .hero-bottom {
     margin-top: 40px;
